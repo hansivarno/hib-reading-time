@@ -1,0 +1,217 @@
+# Translations template for HIB Reading Time.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB Reading Time
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB Reading Time 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language-Team: Bokmål\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr ""
+
+#: hib-reading-time.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr ""
+
+#: product.php:24
+msgid "After content"
+msgstr ""
+
+#: product.php:18
+msgid "Automatic placement"
+msgstr ""
+
+#: product.php:44
+msgid "Bar position"
+msgstr ""
+
+#: product.php:24
+msgid "Before content"
+msgstr ""
+
+#: product.php:24
+msgid "Block or shortcode only"
+msgstr ""
+
+#: product.php:45
+msgid "Bottom"
+msgstr ""
+
+#: hib-reading-time.php:202 panel.php:153
+msgid "Choose image"
+msgstr ""
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr ""
+
+#: product.php:26
+msgid "Display automatically on"
+msgstr ""
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr ""
+
+#: product.php:27
+msgid "Exclude post and page IDs"
+msgstr ""
+
+#: product.php:51
+msgid "Gradient end"
+msgstr ""
+
+#: product.php:33
+msgid "Include word count"
+msgstr ""
+
+#: product.php:37
+msgid ""
+"Leave blank for “5 min read” or write “About {minutes}” for a localized "
+"number and unit. Use {n} for the number alone."
+msgstr ""
+
+#: panel.php:218
+msgid "Live preview"
+msgstr ""
+
+#: product.php:45
+msgid "No bar"
+msgstr ""
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr ""
+
+#: product.php:23
+msgid "Placement"
+msgstr ""
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr ""
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr ""
+
+#: product.php:20
+msgid "Progress bar"
+msgstr ""
+
+#: product.php:49
+msgid "Progress color"
+msgstr ""
+
+#: product.php:19
+msgid "Reading estimate"
+msgstr ""
+
+#: product.php:36
+msgid "Reading time label"
+msgstr ""
+
+#: product.php:40
+msgid "Remaining time label"
+msgstr ""
+
+#: hib-reading-time.php:202
+msgid "Remove"
+msgstr ""
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr ""
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr ""
+
+#: panel.php:224
+msgid "Save changes"
+msgstr ""
+
+#: product.php:31
+msgid "Seconds per image"
+msgstr ""
+
+#: panel.php:179
+msgid "Settings"
+msgstr ""
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr ""
+
+#: product.php:34
+msgid "Show remaining reading time"
+msgstr ""
+
+#: product.php:46
+msgid "The bar follows the article. Only the first bar on each edge is displayed."
+msgstr ""
+
+#: product.php:41
+msgid "The default is “{minutes} remaining”."
+msgstr ""
+
+#: product.php:48
+msgid "Thickness (px)"
+msgstr ""
+
+#: product.php:45
+msgid "Top"
+msgstr ""
+
+#: product.php:31
+msgid "Use 0 to count only words."
+msgstr ""
+
+#: product.php:50
+msgid "Use a gradient"
+msgstr ""
+
+#: panel.php:196
+msgid "User guide"
+msgstr ""
+
+#: product.php:28
+msgid "Words per minute"
+msgstr ""
+
+#: product.php:158
+msgid "{minutes} remaining"
+msgstr ""
+
+#: product.php:157
+msgid "{n} min read"
+msgstr ""
+
+#: product.php:155
+msgid "{n} minute"
+msgstr ""
+
+#: product.php:155
+msgid "{n} minutes"
+msgstr ""
+
+#: product.php:156
+msgid "{n} word"
+msgstr ""
+
+#: product.php:156
+msgid "{n} words"
+msgstr ""
+

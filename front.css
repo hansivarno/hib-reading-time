@@ -1,0 +1,33 @@
+.hibrt {
+	display: flex;
+	align-items: center;
+	gap: .4em .65em;
+	flex-wrap: wrap;
+	margin-block: .85em;
+	line-height: 1.5;
+	font-variant-numeric: tabular-nums;
+	overflow-wrap: anywhere;
+}
+.hibrt svg { inline-size: 1.25em; block-size: 1.25em; flex: none }
+.hibrt-total { font-weight: 600 }
+.hibrt-count, .hibrt-left { padding-inline-start: .65em; border-inline-start: 1px solid currentColor }
+.hibrt-bar {
+	display: block;
+	flex-basis: 100%;
+	block-size: var(--hibrt-height);
+	background: linear-gradient(90deg, var(--hibrt-color), var(--hibrt-end));
+	transform: scaleX(var(--hibrt-ratio, 0));
+	transform-origin: left center;
+	pointer-events: none;
+}
+.hibrt:not(.hibrt-preview) .hibrt-bar { display: none }
+.hibrt-preview .hibrt-bar { --hibrt-ratio: .6 }
+body > .hibrt-bar {
+	position: fixed;
+	inset-inline: 0;
+	z-index: 9995;
+	inset-block-start: max(var(--hibe-announcement-top, 0px), var(--wp-admin--admin-bar--height, 0px));
+}
+body > .hibrt-bar[data-edge="bottom"] { inset-block-start: auto; inset-block-end: var(--hibe-announcement-bottom, 0px) }
+@media (forced-colors: active) { .hibrt-bar { background: CanvasText; forced-color-adjust: none } }
+@media print { .hibrt-bar, .hibrt-left { display: none } }

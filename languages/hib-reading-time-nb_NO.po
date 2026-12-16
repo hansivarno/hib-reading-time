@@ -1,0 +1,221 @@
+# Norwegian Bokmål (Norway) translations for HIB Reading Time.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB Reading Time
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB Reading Time 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language: nb_NO\n"
+"Language-Team: Bokmål\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr "Ingen tilgang."
+
+#: hib-reading-time.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr "Tilpass blokken i sidepanelet for innstillinger."
+
+#: product.php:24
+msgid "After content"
+msgstr "Etter innhold"
+
+#: product.php:18
+msgid "Automatic placement"
+msgstr "Automatisk plassering"
+
+#: product.php:44
+msgid "Bar position"
+msgstr "Plassering av linjen"
+
+#: product.php:24
+msgid "Before content"
+msgstr "Før innhold"
+
+#: product.php:24
+msgid "Block or shortcode only"
+msgstr "Bare blokk eller kortkode"
+
+#: product.php:45
+msgid "Bottom"
+msgstr "Nederst"
+
+#: hib-reading-time.php:202 panel.php:153
+msgid "Choose image"
+msgstr "Velg bilde"
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr "Mørk modus"
+
+#: product.php:26
+msgid "Display automatically on"
+msgstr "Vis automatisk på"
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr "Fjern innstillingene når utvidelsen slettes"
+
+#: product.php:27
+msgid "Exclude post and page IDs"
+msgstr "Ekskluder innlegg og sider med disse ID-ene"
+
+#: product.php:51
+msgid "Gradient end"
+msgstr "Sluttfarge"
+
+#: product.php:33
+msgid "Include word count"
+msgstr "Vis antall ord"
+
+#: product.php:37
+msgid ""
+"Leave blank for “5 min read” or write “About {minutes}” for a localized "
+"number and unit. Use {n} for the number alone."
+msgstr ""
+"La stå tomt for «5 min lesetid» eller skriv «Omtrent {minutes}» for tall "
+"og tidsenhet. Bruk {n} for bare tallet."
+
+#: panel.php:218
+msgid "Live preview"
+msgstr "Forhåndsvisning"
+
+#: product.php:45
+msgid "No bar"
+msgstr "Ingen linje"
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr "Standardinnstillingene er gjenopprettet."
+
+#: product.php:23
+msgid "Placement"
+msgstr "Plassering"
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr "Valg for utvidelsen"
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr "Forhåndsvisning er utilgjengelig. Sjekk verdiene og prøv igjen."
+
+#: product.php:20
+msgid "Progress bar"
+msgstr "Fremdriftslinje"
+
+#: product.php:49
+msgid "Progress color"
+msgstr "Fremdriftsfarge"
+
+#: product.php:19
+msgid "Reading estimate"
+msgstr "Beregning av lesetid"
+
+#: product.php:36
+msgid "Reading time label"
+msgstr "Etikett for lesetid"
+
+#: product.php:40
+msgid "Remaining time label"
+msgstr "Etikett for gjenværende tid"
+
+#: hib-reading-time.php:202
+msgid "Remove"
+msgstr "Fjern"
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr "Gjenopprett standardvalg"
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr "Gjenopprette de opprinnelige innstillingene?"
+
+#: panel.php:224
+msgid "Save changes"
+msgstr "Lagre endringer"
+
+#: product.php:31
+msgid "Seconds per image"
+msgstr "Sekunder per bilde"
+
+#: panel.php:179
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr "Innstillingene er lagret."
+
+#: product.php:34
+msgid "Show remaining reading time"
+msgstr "Vis gjenværende lesetid"
+
+#: product.php:46
+msgid "The bar follows the article. Only the first bar on each edge is displayed."
+msgstr "Linjen følger artikkelen. Bare den første linjen langs hver kant vises."
+
+#: product.php:41
+msgid "The default is “{minutes} remaining”."
+msgstr "Standardteksten er «{minutes} igjen»."
+
+#: product.php:48
+msgid "Thickness (px)"
+msgstr "Tykkelse (px)"
+
+#: product.php:45
+msgid "Top"
+msgstr "Øverst"
+
+#: product.php:31
+msgid "Use 0 to count only words."
+msgstr "Velg 0 for å telle bare ord."
+
+#: product.php:50
+msgid "Use a gradient"
+msgstr "Bruk fargeovergang"
+
+#: panel.php:196
+msgid "User guide"
+msgstr "Brukerveiledning"
+
+#: product.php:28
+msgid "Words per minute"
+msgstr "Ord per minutt"
+
+#: product.php:158
+msgid "{minutes} remaining"
+msgstr "{minutes} igjen"
+
+#: product.php:157
+msgid "{n} min read"
+msgstr "{n} min lesetid"
+
+#: product.php:155
+msgid "{n} minute"
+msgstr "{n} minutt"
+
+#: product.php:155
+msgid "{n} minutes"
+msgstr "{n} minutter"
+
+#: product.php:156
+msgid "{n} word"
+msgstr "{n} ord"
+
+#: product.php:156
+msgid "{n} words"
+msgstr "{n} ord"
+
