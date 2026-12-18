@@ -9,6 +9,8 @@ namespace HIB\Essentials\HibReadingTime;
 
 defined( 'ABSPATH' ) || exit;
 
+require_once __DIR__ . '/sharing.php';
+
 add_action(
 	'admin_menu',
 	static function () {
@@ -283,6 +285,7 @@ function panel(): void {
 				<button type="submit" name="reset_settings" value="1" formnovalidate><?php echo esc_html( __( 'Restore defaults', 'hib-reading-time' ) ); ?></button>
 			</div>
 		</form>
+		<?php share_panel(); ?>
 	</div>
 	<?php
 }

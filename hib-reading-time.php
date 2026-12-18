@@ -3,7 +3,7 @@
  * Plugin Name: HIB Reading Time
  * Plugin URI: https://www.hansivar.no/hib-reading-time.html
  * Description: Show estimated reading time, word count, and a reading progress bar. Adjust reading speed and allow extra time for images.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Hans Ivar Bendiksen
  * Author URI: https://www.hansivar.no/
  * License: GPL-2.0-or-later
@@ -22,7 +22,7 @@ defined( 'ABSPATH' ) || exit;
 
 const SLUG        = 'hib-reading-time';
 const TITLE       = 'HIB Reading Time';
-const VERSION     = '1.0.1';
+const VERSION     = '1.0.2';
 const DIR         = __DIR__ . '/';
 const OPTION      = 'hib_reading_time_options';
 const BLOCK       = 'hib/reading-time';

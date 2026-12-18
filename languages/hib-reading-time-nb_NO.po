@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Reading Time 1.0.1\n"
+"Project-Id-Version: HIB Reading Time 1.0.2\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.10.3\n"
 
-#: panel.php:59
+#: panel.php:61 sharing.php:76
 msgid "Access denied."
 msgstr "Ingen tilgang."
 
@@ -51,11 +51,11 @@ msgstr "Bare blokk eller kortkode"
 msgid "Bottom"
 msgstr "Nederst"
 
-#: hib-reading-time.php:202 panel.php:153
+#: hib-reading-time.php:202 panel.php:155
 msgid "Choose image"
 msgstr "Velg bilde"
 
-#: panel.php:198
+#: panel.php:200
 msgid "Dark mode"
 msgstr "Mørk modus"
 
@@ -63,7 +63,7 @@ msgstr "Mørk modus"
 msgid "Display automatically on"
 msgstr "Vis automatisk på"
 
-#: panel.php:211
+#: panel.php:213
 msgid "Erase settings when this plugin is deleted"
 msgstr "Fjern innstillingene når utvidelsen slettes"
 
@@ -74,6 +74,12 @@ msgstr "Ekskluder innlegg og sider med disse ID-ene"
 #: product.php:51
 msgid "Gradient end"
 msgstr "Sluttfarge"
+
+#: sharing.php:173
+msgid "I am authorized and agree to share this domain for this plugin."
+msgstr ""
+"Jeg har fullmakt og samtykker til å dele dette domenet for denne "
+"utvidelsen."
 
 #: product.php:33
 msgid "Include word count"
@@ -87,7 +93,7 @@ msgstr ""
 "La stå tomt for «5 min lesetid» eller skriv «Omtrent {minutes}» for tall "
 "og tidsenhet. Bruk {n} for bare tallet."
 
-#: panel.php:218
+#: panel.php:220
 msgid "Live preview"
 msgstr "Forhåndsvisning"
 
@@ -95,7 +101,11 @@ msgstr "Forhåndsvisning"
 msgid "No bar"
 msgstr "Ingen linje"
 
-#: panel.php:190
+#: sharing.php:145
+msgid "Nothing was sent. Check the domain and your consent."
+msgstr "Ingenting ble sendt. Kontroller domenet og samtykket."
+
+#: panel.php:192
 msgid "Original settings restored."
 msgstr "Standardinnstillingene er gjenopprettet."
 
@@ -103,13 +113,17 @@ msgstr "Standardinnstillingene er gjenopprettet."
 msgid "Placement"
 msgstr "Plassering"
 
-#: panel.php:208
+#: panel.php:210
 msgid "Plugin preferences"
 msgstr "Valg for utvidelsen"
 
-#: panel.php:39
+#: panel.php:41
 msgid "Preview unavailable. Check your values and try again."
 msgstr "Forhåndsvisning er utilgjengelig. Sjekk verdiene og prøv igjen."
+
+#: sharing.php:177
+msgid "Privacy policy"
+msgstr "Personvernerklæring"
 
 #: product.php:20
 msgid "Progress bar"
@@ -131,19 +145,23 @@ msgstr "Etikett for lesetid"
 msgid "Remaining time label"
 msgstr "Etikett for gjenværende tid"
 
+#: sharing.php:149
+msgid "Removal could not be confirmed. Please try again."
+msgstr "Sletting kunne ikke bekreftes. Prøv igjen."
+
 #: hib-reading-time.php:202
 msgid "Remove"
 msgstr "Fjern"
 
-#: panel.php:225
+#: panel.php:227
 msgid "Restore defaults"
 msgstr "Gjenopprett standardvalg"
 
-#: panel.php:40
+#: panel.php:42
 msgid "Restore the original settings?"
 msgstr "Gjenopprette de opprinnelige innstillingene?"
 
-#: panel.php:224
+#: panel.php:226
 msgid "Save changes"
 msgstr "Lagre endringer"
 
@@ -151,17 +169,61 @@ msgstr "Lagre endringer"
 msgid "Seconds per image"
 msgstr "Sekunder per bilde"
 
-#: panel.php:179
+#: panel.php:181
 msgid "Settings"
 msgstr "Innstillinger"
 
-#: panel.php:190
+#: panel.php:192
 msgid "Settings saved."
 msgstr "Innstillingene er lagret."
+
+#: sharing.php:174
+msgid "Share once"
+msgstr "Del én gang"
+
+#: sharing.php:154
+msgid "Share your website with HIB Tools (optional)"
+msgstr "Del nettstedet ditt med HIB Tools (valgfritt)"
+
+#: sharing.php:167
+msgid "Shared once. No ongoing tracking. Expires on"
+msgstr "Delt én gang. Ingen løpende sporing. Utløper"
+
+#: sharing.php:148
+msgid "Sharing could not be confirmed."
+msgstr "Delingen kunne ikke bekreftes."
+
+#: sharing.php:157
+msgid "Sharing requires a public domain name."
+msgstr "Deling krever et offentlig domenenavn."
+
+#: sharing.php:146
+msgid "Sharing stopped. Your submission has been removed."
+msgstr "Delingen er stoppet. Innsendingen er slettet."
 
 #: product.php:34
 msgid "Show remaining reading time"
 msgstr "Vis gjenværende lesetid"
+
+#: sharing.php:171
+msgid ""
+"Show the developer where this plugin is used. Send the domain above, "
+"plugin ID and a random removal key once to plugins.hansivar.no. Only HIB "
+"administrators can see the submission. No publication or visitor "
+"tracking."
+msgstr ""
+"Vis utvikleren hvor utvidelsen brukes. Domenet over, utvidelsens ID og en"
+" tilfeldig slettenøkkel sendes én gang til plugins.hansivar.no. Bare HIB-"
+"administratorer kan se delingen. Ingen publisering eller sporing av "
+"besøkende."
+
+#: sharing.php:165
+msgid ""
+"Status unknown. Use the removal button to cancel any submission before "
+"trying again."
+msgstr ""
+"Ukjent status. Bruk sletteknappen for å fjerne en eventuell innsending "
+"før du prøver igjen."
 
 #: product.php:46
 msgid "The bar follows the article. Only the first bar on each edge is displayed."
@@ -170,6 +232,14 @@ msgstr "Linjen følger artikkelen. Bare den første linjen langs hver kant vises
 #: product.php:41
 msgid "The default is “{minutes} remaining”."
 msgstr "Standardteksten er «{minutes} igjen»."
+
+#: sharing.php:172
+msgid ""
+"The submission expires after 90 days. You can delete it here sooner. "
+"Uninstalling does not withdraw it. All features work without sharing."
+msgstr ""
+"Delingen utløper etter 90 dager. Du kan slette den her før det. "
+"Avinstallasjon trekker ikke delingen tilbake. Alt fungerer uten deling."
 
 #: product.php:48
 msgid "Thickness (px)"
@@ -187,13 +257,21 @@ msgstr "Velg 0 for å telle bare ord."
 msgid "Use a gradient"
 msgstr "Bruk fargeovergang"
 
-#: panel.php:196
+#: panel.php:198
 msgid "User guide"
 msgstr "Brukerveiledning"
+
+#: sharing.php:169
+msgid "Withdraw and delete submission"
+msgstr "Trekk tilbake og slett delingen"
 
 #: product.php:28
 msgid "Words per minute"
 msgstr "Ord per minutt"
+
+#: sharing.php:147
+msgid "Your website was shared privately with HIB Tools."
+msgstr "Nettstedet er delt privat med HIB Tools."
 
 #: product.php:158
 msgid "{minutes} remaining"

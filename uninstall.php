@@ -7,6 +7,7 @@
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 if ( ! empty( get_option( 'hib_reading_time_options_preferences', array() )['purge'] ) ) {
+	delete_option( 'hib_reading_time_options_site_share' );
 	delete_option( 'hib_reading_time_options' );
 	delete_option( 'hib_reading_time_options_preferences' );
 	if ( 'hib-last-updated' === 'hib-reading-time' ) {

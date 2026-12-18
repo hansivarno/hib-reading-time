@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Reading Time 1.0.1\n"
+"Project-Id-Version: HIB Reading Time 1.0.2\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.10.3\n"
 
-#: panel.php:59
+#: panel.php:61 sharing.php:76
 msgid "Access denied."
 msgstr ""
 
@@ -49,11 +49,11 @@ msgstr ""
 msgid "Bottom"
 msgstr ""
 
-#: hib-reading-time.php:202 panel.php:153
+#: hib-reading-time.php:202 panel.php:155
 msgid "Choose image"
 msgstr ""
 
-#: panel.php:198
+#: panel.php:200
 msgid "Dark mode"
 msgstr ""
 
@@ -61,7 +61,7 @@ msgstr ""
 msgid "Display automatically on"
 msgstr ""
 
-#: panel.php:211
+#: panel.php:213
 msgid "Erase settings when this plugin is deleted"
 msgstr ""
 
@@ -71,6 +71,10 @@ msgstr ""
 
 #: product.php:51
 msgid "Gradient end"
+msgstr ""
+
+#: sharing.php:173
+msgid "I am authorized and agree to share this domain for this plugin."
 msgstr ""
 
 #: product.php:33
@@ -83,7 +87,7 @@ msgid ""
 "number and unit. Use {n} for the number alone."
 msgstr ""
 
-#: panel.php:218
+#: panel.php:220
 msgid "Live preview"
 msgstr ""
 
@@ -91,7 +95,11 @@ msgstr ""
 msgid "No bar"
 msgstr ""
 
-#: panel.php:190
+#: sharing.php:145
+msgid "Nothing was sent. Check the domain and your consent."
+msgstr ""
+
+#: panel.php:192
 msgid "Original settings restored."
 msgstr ""
 
@@ -99,12 +107,16 @@ msgstr ""
 msgid "Placement"
 msgstr ""
 
-#: panel.php:208
+#: panel.php:210
 msgid "Plugin preferences"
 msgstr ""
 
-#: panel.php:39
+#: panel.php:41
 msgid "Preview unavailable. Check your values and try again."
+msgstr ""
+
+#: sharing.php:177
+msgid "Privacy policy"
 msgstr ""
 
 #: product.php:20
@@ -127,19 +139,23 @@ msgstr ""
 msgid "Remaining time label"
 msgstr ""
 
+#: sharing.php:149
+msgid "Removal could not be confirmed. Please try again."
+msgstr ""
+
 #: hib-reading-time.php:202
 msgid "Remove"
 msgstr ""
 
-#: panel.php:225
+#: panel.php:227
 msgid "Restore defaults"
 msgstr ""
 
-#: panel.php:40
+#: panel.php:42
 msgid "Restore the original settings?"
 msgstr ""
 
-#: panel.php:224
+#: panel.php:226
 msgid "Save changes"
 msgstr ""
 
@@ -147,16 +163,54 @@ msgstr ""
 msgid "Seconds per image"
 msgstr ""
 
-#: panel.php:179
+#: panel.php:181
 msgid "Settings"
 msgstr ""
 
-#: panel.php:190
+#: panel.php:192
 msgid "Settings saved."
+msgstr ""
+
+#: sharing.php:174
+msgid "Share once"
+msgstr ""
+
+#: sharing.php:154
+msgid "Share your website with HIB Tools (optional)"
+msgstr ""
+
+#: sharing.php:167
+msgid "Shared once. No ongoing tracking. Expires on"
+msgstr ""
+
+#: sharing.php:148
+msgid "Sharing could not be confirmed."
+msgstr ""
+
+#: sharing.php:157
+msgid "Sharing requires a public domain name."
+msgstr ""
+
+#: sharing.php:146
+msgid "Sharing stopped. Your submission has been removed."
 msgstr ""
 
 #: product.php:34
 msgid "Show remaining reading time"
+msgstr ""
+
+#: sharing.php:171
+msgid ""
+"Show the developer where this plugin is used. Send the domain above, "
+"plugin ID and a random removal key once to plugins.hansivar.no. Only HIB "
+"administrators can see the submission. No publication or visitor "
+"tracking."
+msgstr ""
+
+#: sharing.php:165
+msgid ""
+"Status unknown. Use the removal button to cancel any submission before "
+"trying again."
 msgstr ""
 
 #: product.php:46
@@ -165,6 +219,12 @@ msgstr ""
 
 #: product.php:41
 msgid "The default is “{minutes} remaining”."
+msgstr ""
+
+#: sharing.php:172
+msgid ""
+"The submission expires after 90 days. You can delete it here sooner. "
+"Uninstalling does not withdraw it. All features work without sharing."
 msgstr ""
 
 #: product.php:48
@@ -183,12 +243,20 @@ msgstr ""
 msgid "Use a gradient"
 msgstr ""
 
-#: panel.php:196
+#: panel.php:198
 msgid "User guide"
+msgstr ""
+
+#: sharing.php:169
+msgid "Withdraw and delete submission"
 msgstr ""
 
 #: product.php:28
 msgid "Words per minute"
+msgstr ""
+
+#: sharing.php:147
+msgid "Your website was shared privately with HIB Tools."
 msgstr ""
 
 #: product.php:158

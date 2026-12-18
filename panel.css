@@ -41,3 +41,7 @@
 .hibe-thumbnail img{display:block;max-width:100%;height:auto;border-radius:8px}
 @container(max-width:820px){.hibe-layout{flex-direction:column}.hibe-config,.hibe-sample{width:100%}.hibe-sample{position:static;order:-1;max-height:none}.hibe-actions{padding:10px}.hibe-actions button{flex-grow:1}}
 @media(prefers-reduced-motion:no-preference){.hibe-panel :is(.hibe-actions button,.hibe-choose){transition:box-shadow .16s ease}}
+.hibe-panel .hibe-share{margin-block:14px;overflow-wrap:anywhere;scroll-margin-block-start:60px}
+.hibe-share p{font:inherit;max-inline-size:74ch;color:var(--ink)}
+.hibe-share form{margin:0}
+.hibe-share .hibe-message{background:var(--mint)}
